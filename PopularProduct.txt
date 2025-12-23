@@ -1,0 +1,10 @@
+        <Row className="flex-wrap w-1/2 gap-[24px]">
+          {[...new Array(4)].map((_,idx) => (
+            <Link to="product-detail" className="w-[46%] h-[312px]" key={idx}>
+              <img
+                src="https://media.istockphoto.com/id/1318518224/photo/green-t-shirt-template-mockup.jpg?s=612x612&w=0&k=20&c=mFQsLgTcAUtmI6sg_cGJlWMHoi8j23AFZZTEzoD-B4M="
+                className="w-[312px] h-full object-cover"
+              />
+            </Link>
+          ))}
+        </Row>
